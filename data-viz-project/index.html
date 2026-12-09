@@ -1,122 +1,455 @@
-<!doctype html>
-
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Data Visualization Project</title>
-  <meta name="description" content="Data visualizations about school shootings">
-  <meta name="author" content="Logan Midler">
+    <title>Columbine, Then and Now</title>
+    <meta name="description" content="A look at Columbine's legacy and the generations of students who came after it.">
 
-  <!-- Bootstrap CSS and JavaScript -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTZKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-
+    <!-- Custom stylesheet -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <!-- SKIP LINK (for keyboard and screen reader users) -->
+    <a class="skip-link" href="#main">Skip to content</a>
 
-<div class="container">
+    <!-- TOPPER -->
+    <header class="hero" id="top">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <p class="eyebrow">APRIL 20, 1999</p>
+                <h1>Columbine,<br>Then and Now</h1>
+                <p class="dek">
+                    Twenty-seven years later, the shooting that changed
+                    how America talked about school violence still shapes
+                    the students who came after it.
+                </p>
+                <a class="scroll-cue" href="#opening-photo">SCROLL TO CONTINUE <span aria-hidden="true">↓</span></a>
+            </div>
+        </div>
+    </header>
 
-  <div class="row mb-5">
-    <div class="col-md-12">
+    <!-- OPENING PHOTO -->
+    <section class="photo-section opening-photo" id="opening-photo" aria-label="Opening photograph">
+        <figure class="wide-photo">
+            <img src="columbine.jpg" alt="REPLACE WITH A DESCRIPTION OF WHAT IS VISIBLE IN THIS PHOTO">
+            <figcaption>ADD PHOTO CAPTION AND CREDIT</figcaption>
+        </figure>
+    </section>
 
-      <iframe 
-        title="Number of K-12 school shootings in the United States from 1966 to 2026, by state"
-        aria-label="Choropleth map"
-        id="datawrapper-chart-34rbT"
-        src="https://datawrapper.dwcdn.net/34rbT/2/"
-        scrolling="no"
-        frameborder="0"
-        style="width: 0; min-width: 100% !important; border: none;"
-        height="510"
-        data-external="1">
-      </iframe>
+    <!-- STICKY NAVIGATION -->
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="container nav-inner">
+            <a href="#top" class="nav-title">COLUMBINE, THEN AND NOW</a>
+            <div class="nav-links">
+                <a href="#original-story">The Original Story</a>
+                <a href="#data">The Data</a>
+                <a href="#looking-forward">Looking Forward</a>
+            </div>
+        </div>
+    </nav>
 
-      <script type="text/javascript">
-        (function(){
-          function e(){
-            window.addEventListener(`message`,function(e){
-              if(e.data[`datawrapper-height`]!==void 0){
-                var t=document.querySelectorAll(`iframe`);
-                for(var n in e.data[`datawrapper-height`])
-                  for(var r=0,i;i=t[r];r++)
-                    if(i.contentWindow===e.source){
-                      var a=e.data[`datawrapper-height`][n]+`px`;
-                      i.style.height=a}}})}e()})();
-      </script>
+    <main id="main">
+        <!-- ORIGINAL STORY -->
+        <section class="story-section" id="original-story">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-8 story-copy">
+                        <p class="section-label">THE ORIGINAL STORY</p>
+                        <h2>Columbine, Five Years Later</h2>
 
-    </div>
-  </div>
+                        <p>
+                            Five years after the Columbine shooting, journalist Peter Wilkinson
+                            returned to the story to examine what had happened to the students,
+                            families and community left behind.
+                        </p>
 
+                        <p>
+                            In his 2004 story for Salon, Wilkinson found that there was no single
+                            way people had responded to Columbine. Some survivors were trying to
+                            move forward, while some parents were still searching for answers
+                            about what happened and whether more could have been done to prevent it.
+                        </p>
+                    </div>
+                </div>
 
-  <div class="row mb-5">
-    <div class="col-md-12">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-9">
+                        <figure class="pull-quote">
+                            <blockquote>
+                                <p>“The aftermath of Columbine should have been about the kids. It never has been about the kids.”</p>
+                            </blockquote>
+                            <figcaption>Brian Rohrbough, 2004</figcaption>
+                        </figure>
+                    </div>
+                </div>
 
-      <iframe 
-        title="K-12 School Shooting Incidents by School Level, since 2000."
-        aria-label="Bar Chart"
-        id="datawrapper-chart-6a8Se"
-        src="https://datawrapper.dwcdn.net/6a8Se/1/"
-        scrolling="no"
-        frameborder="0"
-        style="width: 0; min-width: 100% !important; border: none;"
-        height="185"
-        data-external="1">
-      </iframe>
-      <script type="text/javascript">
-        (function(){
-          function e(){
-            window.addEventListener(`message`,function(e){
-              if(e.data[`datawrapper-height`]!==void 0){
-                var t=document.querySelectorAll(`iframe`);
-                for(var n in e.data[`datawrapper-height`])
-                  for(var r=0,i;i=t[r];r++)
-                    if(i.contentWindow===e.source){
-                      var a=e.data[`datawrapper-height`][n]+`px`;
-                      i.style.height=a}}})}e()})();
-      </script>
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-8 story-copy">
+                        <p class="section-label">AFTER 2004</p>
+                        <h2>But Columbine Didn't Stay in 2004</h2>
 
-    </div>
-  </div>
+                        <p>
+                            When Wilkinson's story was published in 2004, Columbine was already
+                            being described as a turning point in how America understood school
+                            violence. But the story did not end there.
+                        </p>
 
+                        <p>
+                            In the years that followed, school shootings continued across the
+                            country. Students who were born after Columbine entered schools where
+                            active-shooter drills, lockdowns and conversations about school safety
+                            had become part of everyday life.
+                        </p>
 
-  
-  <div class="row mb-5">
-    <div class="col-md-12">
+                        <p>
+                            Wilkinson's story focused on how the people closest to Columbine were
+                            trying to understand what happened and decide how to move forward.
+                            More than two decades later, that question has taken on a much larger
+                            meaning.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-      <iframe 
-        title="Students exposed to school shootings over time"
-        aria-label="Column Chart"
-        id="datawrapper-chart-zuNUC"
-        src="https://datawrapper.dwcdn.net/zuNUC/2/"
-        scrolling="no"
-        frameborder="0"
-        style="width: 0; min-width: 100% !important; border: none;"
-        height="521"
-        data-external="1">
-      </iframe>
-      <script type="text/javascript">
-        (function(){
-          function e(){
-            window.addEventListener(`message`,function(e){
-              if(e.data[`datawrapper-height`]!==void 0){
-                var t=document.querySelectorAll(`iframe`);
-                for(var n in e.data[`datawrapper-height`])
-                  for(var r=0,i;i=t[r];r++)
-                    if(i.contentWindow===e.source){
-                      var a=e.data[`datawrapper-height`][n]+`px`;
-                      i.style.height=a}}})}e()})();
-        </script>
+        
+        <section class="photo-section" aria-label="Photograph of Columbine High School">
+            <figure class="wide-photo">
+                <img src="columbine-high-school-rebuilding.webp" alt="A Police Patrol outside Columbine High School on April 17, 2019">
+                <figcaption>A Police Patrol outside Columbine High School on April 17,2019. Source: Time Magazine</figcaption>
+            </figure>
+        </section>
 
-    </div>
-  </div>
+        <!-- DATA: SCHOOL LEVEL -->
+        <section class="data-section" id="data">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-5 data-copy">
+                        <p class="section-label">THE SCALE OF THE PROBLEM</p>
+                        <h2>School Shootings Didn't Stop With Columbine</h2>
 
-</div>
+                        <p>
+                            Columbine became a defining moment in the history of school
+                            violence in the United States. But in the years since, school
+                            shootings have continued to occur across the country.
+                        </p>
 
+                        <p>
+                            Looking at where these incidents have occurred shows that
+                            school shootings have affected students across different
+                            levels of education.
+                        </p>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="chart-card">
+                            <iframe
+                                title="K-12 School Shooting Incidents by School Level, since 2000"
+                                src="https://datawrapper.dwcdn.net/6a8Se/2/"
+                                scrolling="no"
+                                loading="lazy"
+                                height="650">
+                            </iframe>
+                        </div>
+                        <p class="data-source">Source: Violence Prevention Project</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DATA: STUDENTS EXPOSED (text) -->
+        <section class="data-section data-section-alt">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-8 data-copy">
+                        <p class="section-label">THE STUDENTS WHO CAME AFTER</p>
+                        <h2>A Generation That Grew Up With School Shootings</h2>
+
+                        <p>
+                            Columbine happened in 1999. The students who entered school
+                            in the years that followed grew up in a different environment,
+                            where school shootings and lockdowns became increasingly familiar.
+                        </p>
+
+                        <p>
+                            Data from the Washington Post shows how many students have been
+                            exposed to school shootings over time.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FULL-SCREEN STATISTIC -->
+        <section class="stat-break" aria-label="Key statistics">
+            <div class="stat-content">
+                <p class="stat-date">SINCE APRIL 20, 1999</p>
+
+                <p class="stat-number" data-count-to="398000" data-suffix="+">398,000+</p>
+                <p class="stat-label">Students exposed to gun violence at school</p>
+
+                <div class="stat-divider"></div>
+
+                <p class="stat-secondary-number" data-count-to="435">435</p>
+                <p class="stat-secondary-label">School shootings recorded since Columbine</p>
+
+                <p class="stat-source">
+                    Source: The Washington Post. Data through September 2025.
+                </p>
+            </div>
+        </section>
+
+        <!-- DATA: STUDENTS EXPOSED (chart) -->
+        <section class="data-section data-section-alt">
+            <div class="container">
+                <div class="chart-card">
+                    <iframe
+                        title="Students exposed to school shootings over time, since 1999"
+                        src="https://datawrapper.dwcdn.net/zuNUC/3/"
+                        scrolling="no"
+                        loading="lazy"
+                        height="650">
+                    </iframe>
+                </div>
+                <p class="data-source">Source: KFF Analysis of Washington Post Data</p>
+            </div>
+        </section>
+
+            <figure class="wide-photo">
+                <img src="WeekendReading-Columbine-042019.webp" 
+                alt="Students walk out of Columbine with hands behind their heads as cops swarm the school. ">
+                <figcaption>Photo credit: Steve Starr, The New Yorker</figcaption>
+            </figure>
+        </section>
+
+        <!-- DATA: MAP -->
+        <section class="data-section">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-8 data-copy">
+                        <p class="section-label">WHERE IT HAPPENED</p>
+                        <h2>School Shootings Across the Country</h2>
+
+                        <p>
+                            School shootings have occurred across the United States,
+                            affecting communities in different regions of the country.
+                            The map below shows the number of K-12 school shootings
+                            recorded in each state since 1966.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="chart-card chart-card-wide">
+                    <iframe
+                        title="Number of K-12 school shootings in the United States from 1966 to 2026, by state"
+                        src="https://datawrapper.dwcdn.net/34rbT/2/"
+                        scrolling="no"
+                        loading="lazy"
+                        height="800">
+                    </iframe>
+                </div>
+                <p class="data-source">Source: K-12 School Shooting Database</p>
+            </div>
+        </section>
+
+        <!-- MOVING FORWARD -->
+        <section class="story-section">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-8 story-copy">
+                        <p class="section-label">MOVING FORWARD</p>
+                        <h2>There Was No One Way to Move On</h2>
+
+                        <p>
+                            Five years after the shooting, Wilkinson found that the people
+                            who survived Columbine had responded to the tragedy in very
+                            different ways. Some continued to search for answers, while
+                            others tried to put the shooting behind them and focus on their
+                            lives after high school.
+                        </p>
+
+                        <p>
+                            Survivors such as Pat Ireland and Richie Castaldo had returned
+                            to school, gone to college and begun building lives beyond
+                            Columbine. Their experiences were different, but both showed
+                            that surviving the shooting did not mean living the rest of
+                            their lives in the same place emotionally.
+                        </p>
+
+                        <p>
+                            Others, including parents who lost children, continued to
+                            question what happened and whether more could have been done.
+                            For them, moving forward did not necessarily mean leaving
+                            Columbine behind.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHOTO: MEMORIAL (contained because the image file is small) -->
+        <section class="photo-section" aria-label="Photograph of the Columbine memorial">
+            <figure class="wide-photo wide-photo-contained">
+                <img src="columbine-memorial-600x401.jpg"
+                     alt="The Columbine memorial's Wall of Healing, displaying a reflection about what the community has learned since the shooting.">
+                <figcaption>A quote from the “Wall of Healing”. Credit: Caroline Smith</figcaption>
+            </figure>
+        </section>
+
+        <!-- PULL QUOTE -->
+        <section class="quote-section">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-9">
+                        <figure class="pull-quote">
+                            <blockquote>
+                                <p>“I try not to dwell on that. It’s better to look forward.”</p>
+                            </blockquote>
+                            <figcaption>Pat Ireland, 2004</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2026 -->
+        <section class="story-section">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-8 story-copy">
+                        <p class="section-label">TWENTY-SEVEN YEARS LATER</p>
+                        <h2>Columbine Became a Beginning, Not an Ending</h2>
+
+                        <p>
+                            When Wilkinson wrote about Columbine in 2004, the shooting
+                            was still relatively recent for the students and families
+                            who had lived through it. Twenty-seven years later, the
+                            questions surrounding school violence have become part of
+                            a much larger national conversation.
+                        </p>
+
+                        <p>
+                            Students who were not yet born when Columbine happened have
+                            since grown up in schools where lockdown drills, active
+                            shooter training and discussions about school safety are
+                            familiar parts of the school experience.
+                        </p>
+
+                        <p>
+                            The story of Columbine is therefore no longer only about
+                            what happened on April 20, 1999. It is also about what
+                            happened afterward, and how the students who came after
+                            Columbine experienced a changed school environment.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHAT CHANGED -->
+        <section class="story-section story-section-muted">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-8 story-copy">
+                        <p class="section-label">WHAT CHANGED</p>
+                        <h2>A New Reality for American Schools</h2>
+
+                        <p>
+                            Columbine did not create school shootings, but it became one
+                            of the shootings that shaped how Americans understood the
+                            threat. The images and stories from April 20, 1999 reached
+                            people far beyond Littleton, Colorado, and the shooting
+                            quickly became part of a national conversation about school
+                            safety and violence.
+                        </p>
+
+                        <p>
+                            In the years that followed, schools changed how they prepared
+                            for emergencies. Lockdown procedures, active-shooter drills
+                            and other safety measures became familiar to students and
+                            teachers across the country.
+                        </p>
+
+                        <p>
+                            But preparation for violence also became part of the everyday
+                            experience of growing up in school. For students who entered
+                            classrooms years after Columbine, drills and lockdowns could
+                            feel like a normal part of school rather than something
+                            connected to a single event in 1999.
+                        </p>
+
+                        <p>
+                            That shift is part of what makes Columbine different when
+                            viewed from 2026. The shooting is now history for an entire
+                            generation of students who were born after it happened,
+                            even as the questions it raised continue to shape their
+                            experience of school.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLOSING -->
+        <section class="story-section closing-section" id="looking-forward">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-8 story-copy">
+                        <p class="section-label">LOOKING FORWARD</p>
+                        <h2>Columbine Is Still Part of the Story</h2>
+
+                        <p>
+                            In 2004, Wilkinson's story asked what it meant to move
+                            forward after Columbine. There was no single answer then,
+                            and there is no single answer now.
+                        </p>
+
+                        <p>
+                            For some survivors and families, moving forward meant
+                            rebuilding their lives. For others, it meant continuing
+                            to ask questions about what happened and what could have
+                            been different. Both responses became part of Columbine's
+                            legacy.
+                        </p>
+
+                        <p>
+                            Twenty-seven years later, Columbine remains a reference
+                            point for understanding school shootings in America. But
+                            its legacy is not only about the day the shooting happened.
+                            It is also about the students who came after, the schools
+                            that changed and the communities still trying to understand
+                            what comes next.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <p class="footer-title">Columbine, Then and Now</p>
+            <p>Reporting and design by Logan Midler</p>
+            <p>
+                Sources include Salon, the K-12 School Shooting Database,
+                Violence Prevention Project and KFF Analysis of Washington Post Data.
+            </p>
+            <a href="#top" class="back-to-top">BACK TO TOP ↑</a>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
 </body>
 </html>
